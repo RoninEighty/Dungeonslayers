@@ -7,13 +7,14 @@ references:
 source:  <a href="https://dungeonslayers.net/download/DS4FWZauberwerk.pdf">Zauberwerk - Eine Ergänzung für Dungeonslayers</a> von Christian Kennig und Sven Lotz
 title: Zauberwerk - Eine Ergänzung für Dungeonslayers
 ---
+# Zauberwerk
 **Eine Ergänzung für Dungeonslayers - von Christian Kennig und Sven Lotz**
 **für DS4 überarbeitet von Wolfgang Gloss**  
 
-# Vorwort
+## Vorwort
 Dieser Ergänzungsband enthält neben Hinweisen zur Magie ein alternatives Magiesystem für Dungeonslayers, welches dem Zaubereinsatz Ressourcen unterwirft, ihn gleichzeitig aber auch kalkulierbarer macht und die Magie in ein gänzlich anderes Licht rückt.
 
-# Das Manasystem
+## Das Manasystem
 Im Manasystem, einem alternativen Magiesystem für Dungeonslayers verfügt jeder Zauberwirker über das sogenannte Mana, mit dem er seine Zauber wirkt.
 
 > Anzahl Manapunkte = **GEI + AU + Stufe**
@@ -22,15 +23,15 @@ Die Abklingzeiten von Zaubern und das Zauberwechseln kommen mit diesen Regeln ni
 
 In den nachfolgenden Tabellen unter **'Zaubersprüche'** sind bei jedem Zauberspruch (nach allen drei Zauberwirkerklassen sortiert) aufgelistet, wieviel **Manapunkte (MP)**  seine Anwendung kostet. Mißlingt eine Zaubern- bzw. Zielzaubern-Probe, wird das Mana nicht verschwendet (Ausnahme siehe Zauberpatzer).
 
-## Zauberpatzer
+### Zauberpatzer
 Wird ein **Zauberpatzer** geworfen, mißlingt nicht nur der Spruch, es gehen auch die Manapunkte, welche der Zauber gekostet hätte, verloren.
 
-## Manapunkte regenerieren
+### Manapunkte regenerieren
 Im wachen Zustand regenerieren Zauberwirker 1 MP pro Stunde (was durch das neue Talent Meditation noch erhöht werden kann).
 
 Schlafend regenerieren sie 2 MP pro Stunde.
 
-# Talente im Manasystem
+## Talente im Manasystem
 Die Talente Abklingen und Wechsler entfallen im Manasystem, evtl. bereits investierte Talent-punkte können neu verteilt werden.
 
 **Dafür gibt es zwei neue Talente:**   
@@ -81,20 +82,20 @@ Die Talente Abklingen und Wechsler entfallen im Manasystem, evtl. bereits invest
 > Erzmagier 16 (III)  
 > Pro Talentrang kann der Erzmagier einen bestimmten Zauber zusätzlich aktiv halten, was bedeutet, dass er für einen Manapunkt mehr für den zusätzlichen Spruch diesen in der gleichen Runde wirken kann. Bei Erwerb eines Talentrangs muss festgelegt werden, für welchen Zauber dieser ausgegeben wird.
 
-# Gegenstände im Manasystem
+## Gegenstände im Manasystem
 
-## Tränke
+### Tränke
 *Abkling-* und *Zauberwechslertränke* funktionieren im Manasystem ähnlich wie Heiltränke, stellen W20/2 MP sofort wieder her, heißen **Manatränke** und kosten jeweils 25 GM.
 
-## Gegenstände
+### Gegenstände
 Gegenstände, die einen Bonus auf *Abkling*oder *Zauberwechselproben* gaben, addieren im Manasystem diesen Bonus auf die MP des Trägers.
 
-## Zauberstäbe
+### Zauberstäbe
 Im Manasystem senken Zauberstäbe die Kosten ihres Zaubers um 1 MP (jedoch ist keine Senkung auf Null oder niedriger möglich).
 
 Zusätzlich gibt ein Zauberstab auf die für seinen Zauber nötige Probe einen Bonus von +1.
 
-# Zaubersprüche
+## Zaubersprüche
 für das Dungeonslayers Standardmagiesystem sowie das Manasystem
 
 | Zauber                   | Art | Zauberbonus            | H          | Z                 | S           | Distanz                             | Dauer                         | Abklingzeit | Effekt                                                                                                                                  | Gold |

@@ -18,11 +18,11 @@ Diese treffsicheren Mörder schlagen schnell und tödlich zu, sei es aus sichere
 
 ### Talente
 
-| TALENTE                                                               |
-| --------------------------------------------------------------------- |
+| TALENTE                                                                |
+| ---------------------------------------------------------------------- |
 | [Akrobat](/talente/akrobat.md) 10 (V)                                  |
 | [Ausweichen](/talente/ausweichen.md) 10 (V)                            |
-| Fieser Schuß 12 (V)                                                   |
+| Fieser Schuß 12 (V)                                                    |
 | [Gezieltes Gift](/talente/gezieltes-gift.md) 14 (III)                  |
 | [Heimlichkeit](/talente/heimlichkeit.md) 10 (V)                        |
 | [Hinterhältiger Angriff](/talente/hinterhaeltiger-angriff.md) 10 (III) |
